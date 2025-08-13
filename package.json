@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "dev": "tsx worker.mts",
+    "build": "tsc",
+    "start": "node dist/worker.js"
+  },
+  "dependencies": {
+    "@hatchet-dev/typescript-sdk": "^1.9.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
