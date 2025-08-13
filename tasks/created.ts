@@ -1,5 +1,5 @@
-import { hatchet } from "../clients"
-import { sendSlackMessage } from "../services/slack"
+import { hatchet } from "../clients.js"
+import { sendSlackMessage } from "../services/slack.js"
 
 type StarCreated = {
     action: "created"

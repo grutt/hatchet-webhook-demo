@@ -1,8 +1,9 @@
 {
+  "type": "module",
   "scripts": {
     "dev": "tsx worker.mts",
     "build": "tsc",
-    "start": "node dist/worker.js"
+    "start": "node dist/worker.mjs"
   },
   "dependencies": {
     "@hatchet-dev/typescript-sdk": "^1.9.4"
